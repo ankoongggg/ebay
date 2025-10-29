@@ -1,0 +1,183 @@
+[{
+  "_id": {
+    "$oid": "68a7209c3dd7e2a76fca0292"
+  },
+  "code": "SHOP60K",
+  "discount": 60,
+  "discountType": "fixed",
+  "maxDiscount": 50000,
+  "expirationDate": {
+    "$date": "2025-09-22T00:00:00.000Z"
+  },
+  "minOrderValue": 200,
+  "usageLimit": 100,
+  "usedCount": 0,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68a492c5d3044c84edf35067"
+  },
+  "applicableShop": false,
+  "applicableProducts": [
+    {
+      "$oid": "60d21b4667d0d8992e610c8d"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-08-21T13:35:24.482Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-23T09:16:08.112Z"
+  },
+  "__v": 7
+},
+{
+  "_id": {
+    "$oid": "68a88485ae541a5d6074ae73"
+  },
+  "code": "ALL100",
+  "discount": 20,
+  "discountType": "percentage",
+  "maxDiscount": 200,
+  "expirationDate": {
+    "$date": "2025-08-29T00:00:00.000Z"
+  },
+  "minOrderValue": 100,
+  "usageLimit": 10,
+  "usedCount": 4,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68a492c5d3044c84edf35067"
+  },
+  "applicableShop": true,
+  "applicableProducts": [],
+  "createdAt": {
+    "$date": "2025-08-22T14:53:57.917Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-23T07:55:34.827Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ac86b141ace97fe591f80b"
+  },
+  "code": "VUI",
+  "discount": 20,
+  "discountType": "percentage",
+  "maxDiscount": 300,
+  "expirationDate": {
+    "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "minOrderValue": 1,
+  "usageLimit": 3,
+  "usedCount": 0,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68a492c5d3044c84edf35067"
+  },
+  "applicableShop": false,
+  "applicableProducts": [
+    {
+      "$oid": "60d21b4667d0d8992e610c8e"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-08-25T15:52:17.414Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-25T15:52:17.414Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade3f842567360e78fd3aa"
+  },
+  "code": "XAUGAI",
+  "discount": 30,
+  "discountType": "percentage",
+  "maxDiscount": 30,
+  "expirationDate": {
+    "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "minOrderValue": 100,
+  "usageLimit": 1000,
+  "usedCount": 0,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "applicableShop": true,
+  "applicableProducts": [],
+  "createdAt": {
+    "$date": "2025-08-26T16:42:32.723Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T02:48:56.733Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68ae6d41fce225f34341f82a"
+  },
+  "code": "ALL1000",
+  "discount": 30,
+  "discountType": "percentage",
+  "maxDiscount": 200,
+  "expirationDate": {
+    "$date": "2025-08-28T00:00:00.000Z"
+  },
+  "minOrderValue": 500,
+  "usageLimit": 100,
+  "usedCount": 0,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "applicableShop": true,
+  "applicableProducts": [],
+  "createdAt": {
+    "$date": "2025-08-27T02:28:17.039Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T02:28:17.039Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ae720afce225f34341f89d"
+  },
+  "code": "ADDALL",
+  "discount": 20,
+  "discountType": "percentage",
+  "maxDiscount": 200,
+  "expirationDate": {
+    "$date": "2025-08-29T00:00:00.000Z"
+  },
+  "minOrderValue": 500,
+  "usageLimit": 10,
+  "usedCount": 0,
+  "isActive": true,
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "applicableShop": false,
+  "applicableProducts": [
+    {
+      "$oid": "68ade0e71a424da2f8769397"
+    },
+    {
+      "$oid": "68ade00d1a424da2f876934a"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-08-27T02:48:42.906Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T02:48:42.906Z"
+  },
+  "__v": 0
+}]

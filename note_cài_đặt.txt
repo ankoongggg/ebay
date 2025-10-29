@@ -1,0 +1,61 @@
+I Cài đặt Backend (Node.js + Express + MongoDB)
+1. Cài đặt
+cd backend
+npm install
+
+2. Chạy server
+npm run start
+
+3. Scripts có sẵn
+
+start: chạy server bằng nodemon
+
+migrate:images: chạy script src/scripts/migrate-images-to-minio.js (dùng để chuyển ảnh sang MinIO/S3)
+
+4. Các thư viện chính
+
+express: REST API framework
+
+mongoose: kết nối MongoDB
+
+jsonwebtoken, bcryptjs: xác thực & mã hóa mật khẩu
+
+multer, multer-s3, multer-storage-cloudinary: upload ảnh (S3, Cloudinary)
+
+@aws-sdk/client-s3: làm việc với S3/MinIO
+
+nodemailer: gửi email
+
+socket.io: real-time (chat, notification)
+
+node-cron: chạy cron job
+
+
+II Cài đặt Frontend (React + CRA + MUI + Tailwind)
+1. Cài đặt
+cd frontend
+npm install
+
+2. Chạy dự án
+npm start
+
+3. Build production
+npm run build
+
+4. Các thư viện chính
+
+react, react-dom, react-router-dom: core React + router
+
+redux, @reduxjs/toolkit, redux-thunk, redux-persist: quản lý state
+
+axios: gọi API
+
+MUI + Ant Design + Tailwind: UI framework
+
+socket.io-client: kết nối real-time với backend
+
+react-toastify: thông báo
+
+chart.js, recharts, react-chartjs-2, @mui/x-charts: vẽ biểu đồ
+
+date-fns, dayjs: xử lý ngày tháng

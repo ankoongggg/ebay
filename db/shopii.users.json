@@ -1,0 +1,234 @@
+[{
+  "_id": {
+    "$oid": "60d21b4667d0d8992e610c88"
+  },
+  "username": "johndoe",
+  "fullname": "John Doe",
+  "email": "thangnguyen11112002@gmail.com",
+  "password": "$2b$10$GHVNmgYB9W9RE2Fs6BCAsOeMl5ec.KjMQ8sOTHRmaak0yJ3qZGkBe",
+  "role": "buyer",
+  "avatarURL": "http://63.141.253.242:9000/shopii/uploads/john.jpg",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2023-06-21T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T19:30:56.460Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "60d21b4667d0d8992e610c89"
+  },
+  "username": "janesmith",
+  "fullname": "Jane Smith",
+  "email": "thangndhe172360@fpt.edu.vn",
+  "password": "$2b$10$1Go/Ylo796VDgR/Lm70z1OVWCqQiqyhTksWNX6CiGpCSUU5T3bk3u",
+  "role": "seller",
+  "avatarURL": "http://63.141.253.242:9000/shopii/uploads/avatar-generations_prsz.600.jpg",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2023-06-21T11:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T19:30:56.495Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "60d21b4667d0d8992e610c8a"
+  },
+  "username": "admin",
+  "fullname": "Admin User",
+  "email": "winfourt4@gmail.com",
+  "password": "$2b$10$CNFkKPzNZDfP/L12.8unZ.hLmkfaf0z.pRSfpRze/Kmczrz.N5mna",
+  "role": "admin",
+  "avatarURL": "http://63.141.253.242:9000/shopii/uploads/admin.jpg",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2023-06-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T19:30:56.530Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a87593cc5402719b922853"
+  },
+  "username": "Mi2663",
+  "fullname": "Trần Quỳnh Chi",
+  "email": "marisboy2606@gmail.com",
+  "password": "$2b$10$b9RSgdVvZRuagmrw84n80u9GBf7lbN4LfIheSquURohpXjuRW.Yxi",
+  "role": "seller",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-22T13:50:11.070Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T13:51:54.093Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8c91d9e88034b2167d0c1"
+  },
+  "username": "nguoiban",
+  "fullname": "Người Bán",
+  "email": "nguoiban@gmail.com",
+  "password": "$2b$10$KAF3EtsJ5tdwt.vmOBujsO6dN11oAx1RpEpliavCTKFPcu5UhAIrS",
+  "role": "seller",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-22T19:46:37.168Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T19:48:15.712Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8cc0b9e88034b2167d2f7"
+  },
+  "username": "nguoiban2",
+  "fullname": "Người Bán",
+  "email": "nguoiban2@gmail.com",
+  "password": "$2b$10$CNFkKPzNZDfP/L12.8unZ.hLmkfaf0z.pRSfpRze/Kmczrz.N5mna",
+  "role": "buyer",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-22T19:59:07.502Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T19:59:07.502Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8ce6a196385fda08a0baa"
+  },
+  "username": "nguoiban3",
+  "fullname": "Người Bán",
+  "email": "nguoiban3@gmail.com",
+  "password": "$2b$10$X5VsdxSanTM9OEQRAJkUo.GHK9NtXDDe3MvnUqMgwfk7I/bcVZ2De",
+  "role": "seller",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-22T20:09:14.507Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T20:09:46.754Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a492c5d3044c84edf35067"
+  },
+  "username": "duong",
+  "fullname": "duong duong",
+  "email": "duong@gmail.com",
+  "password": "$2b$10$KdkMunyTwT18CaC4FDmE7.wTYnsl00BwjMCov73JYWK2URB3jMB4u",
+  "role": "seller",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-19T15:05:41.957Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-20T03:06:36.784Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ac86e041ace97fe591f80f"
+  },
+  "username": "nguoimua",
+  "fullname": "Người mua",
+  "email": "nguoimua@gmail.com",
+  "password": "$2b$10$HkwHqJT.p8RCcLHJA0RvV.lFcw0BCn1QDYEzuSyoUtt/leMX29KPW",
+  "role": "buyer",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-25T15:53:04.849Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-25T15:53:04.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68adde121a424da2f87692a2"
+  },
+  "username": "nguoimuaz",
+  "fullname": "Người mua",
+  "email": "nguoimuaz@gmail.com",
+  "password": "$2b$10$tkrh3hYOUP470jtzYQ2tY.ZUCy6zuE46mRRyWSbaqBKTSLMJ9gYqC",
+  "role": "buyer",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-26T16:17:22.190Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:17:22.190Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "username": "nguoibanz",
+  "fullname": "SHOP NỮ",
+  "email": "nguoibanz@gmail.com",
+  "password": "$2b$10$mFEZL0DwzKRw2uiYFdtBhOBaR6OoLc6I3Hxztk/JqsugjuQ8Cmf3q",
+  "role": "seller",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-26T16:20:56.278Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:22:02.495Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ae6cd4fce225f34341f7b8"
+  },
+  "username": "nguoimua80",
+  "fullname": "Người mua",
+  "email": "nguoiban80@gmail.com",
+  "password": "$2b$10$Rp/qC61vpBIaJkbyThyrB.IXoV2ht9oE800dSNJFUMGF2vXK8t1HG",
+  "role": "buyer",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-27T02:26:28.889Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T02:26:28.889Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ae7267fce225f34341f8f8"
+  },
+  "username": "nguoimuaabc",
+  "fullname": "Người mua",
+  "email": "nguoimuaabc@x.com",
+  "password": "$2b$10$oOz46Om1Xfr0bhS1OLNxV.GAFU5.LsGIagyxIlcAsMAkJyM9jsdeu",
+  "role": "buyer",
+  "action": "unlock",
+  "createdAt": {
+    "$date": "2025-08-27T02:50:15.082Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T02:50:15.082Z"
+  },
+  "__v": 0
+}]

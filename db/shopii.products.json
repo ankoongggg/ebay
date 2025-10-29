@@ -1,0 +1,208 @@
+[{
+  "_id": {
+    "$oid": "68ade00d1a424da2f876934a"
+  },
+  "title": "Áo Bra Coolflex Everyday Active",
+  "description": "Áo Bra Coolflex Everyday Active là lựa chọn lý tưởng, mang đến sự hỗ trợ vừa phải và cảm giác thoải mái cho mọi hoạt động từ tập luyện đến mặc hàng ngày. Sản phẩm là sự kết hợp tinh tế giữa chất liệu vải chính gồm 69% Nylon và 31% Spandex cùng vải phối Power Mesh (80% Nylon, 20% Spandex) thoáng khí. Công nghệ vải CoolFlex độc quyền phát huy tối đa ưu điểm của sự kết hợp này, tạo nên một chiếc áo siêu nhẹ, co giãn 4 chiều vượt trội, nhanh khô và thoát ẩm hiệu quả. Khi mặc, bạn sẽ cảm nhận ngay bề mặt vải mềm mại, êm ái lướt trên da, ôm vừa vặn theo đường cong cơ thể nhưng không hề gây bí bách, đồng thời giữ form dáng ổn định sau nhiều lần sử dụng.",
+  "price": 300,
+  "image": "https://cdn.liteease.com/shopii/uploads/bra-coolflex-everyday-active-thumb-1_72-1756225529549.png",
+  "categoryId": {
+    "$oid": "68a72e4a3838dfe4e37e3db4"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:25:49.613Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:25:49.613Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade0e71a424da2f8769397"
+  },
+  "title": "Set áo Singlet thể thao nữ Slim Tee + Bra CoolFlex",
+  "description": "Set đồ thể thao nữ Singlet Slim Tee và Bra CoolFlex là combo áo thể thao nữ hoàn hảo, kết hợp hài hòa giữa phong cách và hiệu suất trong một thiết kế 2 trong 1 thông minh. Lớp áo single nữ bên ngoài, với chất liệu 91% Polyester và 9% Spandex, mang đến sự nhẹ nhàng, bền bỉ và khô nhanh. Điểm nhấn công nghệ của set đồ nằm ở chiếc áo bra nữ bên trong, được chế tác từ công nghệ vải CoolFlex độc quyền. Với sự kết hợp tinh tế của 69% Nylon và 31% Spandex, công nghệ này tạo ra một chất liệu siêu nhẹ, sở hữu độ co giãn 4 chiều vượt trội và khả năng thoát ẩm hiệu quả. Khi mặc, bạn sẽ cảm nhận ngay bề mặt vải mềm mại, êm ái lướt trên da, mang lại cảm giác \"mặc như không mặc\" đầy thoải mái. Sự kết hợp của hai lớp áo tạo nên một hệ thống trang phục hoàn chỉnh: singlet bên ngoài thoáng khí, bra bên trong hỗ trợ và giữ cho cơ thể luôn khô ráo từ bên trong. Kết quả là bạn có được sự linh hoạt tối đa và cảm giác tự tin, thoải mái trong mọi chuyển động.",
+  "price": 489,
+  "image": "https://cdn.liteease.com/shopii/uploads/combo-singlet-bra-17-den-1756225713430.png",
+  "categoryId": {
+    "$oid": "68a72e4a3838dfe4e37e3db4"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:29:27.559Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:29:27.559Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade2751a424da2f8769457"
+  },
+  "title": "Áo Bra chạy bộ phối lưới Medium Support",
+  "description": "Vải có khả năng thấm hút mồ hôi từ bề mặt da và phối Mesh sẽ giúp tăng khả năng thoáng khí hơn",
+  "price": 380,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh1-1756226154549.avif",
+  "categoryId": {
+    "$oid": "68a72e4a3838dfe4e37e3db4"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:36:05.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:36:21.615Z"
+  },
+  "__v": 0,
+  "auctionEndTime": null
+},
+{
+  "_id": {
+    "$oid": "68ade3091a424da2f8769487"
+  },
+  "title": "Áo Crop top nữ Pickleball Dink Shot",
+  "description": "Thoải mái và thoáng khí. \nBảo quản : Giặt máy nhẹ - Sấy ở mức nhiệt thấp\nKhông dùng chất tẩy - Không giặt khô",
+  "price": 320,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh2-1756226303759.avif",
+  "categoryId": {
+    "$oid": "68a72e4a3838dfe4e37e3db4"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:38:33.608Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:38:33.608Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade35a1a424da2f87694cd"
+  },
+  "title": "Áo Polo nữ Pickleball Baseline",
+  "description": "89% Recycled Polyester 11% Spandex",
+  "price": 399,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh3-1756226377348.avif",
+  "categoryId": {
+    "$oid": "60d21b4667d0d8992e610c86"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:39:54.664Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:39:54.664Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade3af1a424da2f87694ea"
+  },
+  "title": "Váy Pickleball Baseline",
+  "description": "Vải chính: Ít nhăn, co giãn\n\nVải đai và vải lót ôm sát cơ thể: Thoáng khí, thấm hút\nCó túi đựng tiện lợi ở các vị trí",
+  "price": 200,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh4-1756226473132.avif",
+  "categoryId": {
+    "$oid": "60d21b4667d0d8992e610c86"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:41:19.576Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:41:19.576Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade4041a424da2f876950c"
+  },
+  "title": "Váy Polo Pickleball Dink Shot",
+  "description": "Co giãn và nhẹ\nCó túi đựng tiện lợi",
+  "price": 299,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh5-1756226557801.avif",
+  "categoryId": {
+    "$oid": "60d21b4667d0d8992e610c86"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:42:44.845Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:42:44.845Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade4501a424da2f876954d"
+  },
+  "title": "Áo Drop Arm Chạy bộ nữ Mesh Tank",
+  "description": "Tight fit\n\nSinglet mặc ngoài (không gồm áo bra)\nMẫu cao 1m68, nặng 47kg, 78-60-90(cm) - Size S",
+  "price": 200,
+  "image": "https://cdn.liteease.com/shopii/uploads/anh6-1756226633087.avif",
+  "categoryId": {
+    "$oid": "68a72e4a3838dfe4e37e3db4"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:44:00.259Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:44:00.259Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade4601a424da2f8769558"
+  },
+  "title": "Túi Đựng Mỹ Phẩm Sang Trọng Dễ Thương Kuromi Melody Kirby Túi Xách Kawaii Kuromi Sang Trọng Đồ Chơi Cô Gái Quà Tặng",
+  "description": "Thiết kế đáng yêu: Nó được thiết kế trên Kuromi Cinnamoroll Melody dễ thương, được mọi người ưa chuộng.\n\nChất liệu Sang trọng mềm mại: Túi trang điểm màu hồng này được làm bằng bông PP. Nó rất mềm khi chạm vào, thân thiện với da và chất lượng cao.\n\nKích thước hoàn hảo: 20cm * 10cm / 7.8 * 4in. Kích thước phù hợp cho các sản phẩm hàng ngày của bạn như cọ trang điểm, máy tính xách tay, điện thoại di động, chìa khóa, v.v. Trọng lượng nhẹ nhưng đủ không gian.\n\nỨng dụng rộng rãi: Nó có thể được sử dụng như một túi mỹ phẩm, túi du lịch, túi đựng đồ vệ sinh hoặc thậm chí là một chiếc ví. Hoàn hảo cho chuyến đi, du lịch, kỳ nghỉ, kỳ nghỉ, chuyến đi công tác và nhiều loại hoạt động ngoài trời.\n\nMột món quà dễ thương: Với đôi mắt to đáng yêu của nó, nó là một món quà tuyệt vời cho các cô gái, bạn bè, người thân, trẻ em vào sinh nhật, Giáng sinh, họp mặt gia đình và lễ hội. Chúng có thể được quan tâm bởi món quà dễ thương này.",
+  "price": 60,
+  "image": "https://cdn.liteease.com/shopii/uploads/sg-11134201-7qvex-lft8d4cbtcoka9-1756226645253.png",
+  "categoryId": {
+    "$oid": "60d21b4667d0d8992e610c87"
+  },
+  "sellerId": {
+    "$oid": "68addee81a424da2f876930e"
+  },
+  "isAuction": true,
+  "createdAt": {
+    "$date": "2025-08-26T16:44:16.955Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:44:16.955Z"
+  },
+  "__v": 0
+}]

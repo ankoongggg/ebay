@@ -1,0 +1,103 @@
+[{
+  "_id": {
+    "$oid": "6880150405b3541d947dcfe0"
+  },
+  "orderItemId": {
+    "$oid": "68800e8112519642912aeef2"
+  },
+  "raisedBy": {
+    "$oid": "60d21b4667d0d8992e610c88"
+  },
+  "description": "lỗi",
+  "status": "open",
+  "createdAt": {
+    "$date": "2025-07-22T22:47:32.088Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-22T22:47:32.088Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68805601b2338f453606df24"
+  },
+  "orderItemId": {
+    "$oid": "688051f3b2338f453606b962"
+  },
+  "raisedBy": {
+    "$oid": "60d21b4667d0d8992e610c88"
+  },
+  "description": "hàng lỗi",
+  "status": "under_review",
+  "createdAt": {
+    "$date": "2025-07-23T03:24:49.860Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-23T03:25:41.762Z"
+  },
+  "__v": 0,
+  "resolution": "trả hàng"
+},
+{
+  "_id": {
+    "$oid": "60d21b4667d0d8992e610caf"
+  },
+  "orderItemId": {
+    "$oid": "60d21b4667d0d8992e610c90"
+  },
+  "raisedBy": {
+    "$oid": "60d21b4667d0d8992e610c88"
+  },
+  "description": "Product arrived with minor scratches",
+  "status": "under_review",
+  "resolution": null,
+  "createdAt": {
+    "$date": "2023-06-28T13:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2023-06-29T09:10:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ae7b8eab3b28c11d1bcfb3"
+  },
+  "orderItemId": {
+    "$oid": "68ae7922ab3b28c11d1bcd40"
+  },
+  "raisedBy": {
+    "$oid": "68ae7267fce225f34341f8f8"
+  },
+  "description": "tệ",
+  "status": "resolved",
+  "createdAt": {
+    "$date": "2025-08-27T03:29:18.213Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T03:51:13.952Z"
+  },
+  "__v": 0,
+  "resolution": "jjjjjjjjjj"
+},
+{
+  "_id": {
+    "$oid": "68ae7c51ab3b28c11d1bd17c"
+  },
+  "orderItemId": {
+    "$oid": "68ae7bdfab3b28c11d1bd065"
+  },
+  "raisedBy": {
+    "$oid": "68ae7267fce225f34341f8f8"
+  },
+  "description": "xau",
+  "status": "closed",
+  "createdAt": {
+    "$date": "2025-08-27T03:32:33.710Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T03:51:57.264Z"
+  },
+  "__v": 0,
+  "resolution": "Cancelled by buyer"
+}]
